@@ -18,13 +18,13 @@
     "react-dnd-html5-backend": "^16.0.1",
     "react-dom": "^18.2.0",
     "react-redux": "^8.0.5",
-    "react-router-dom": "^6.13.0",
+    "react-router-dom": "^6.30.4",
     "react-scripts": "5.0.1",
     "redux": "^4.2.1",
     "redux-thunk": "^2.4.2",
     "save-dev": "^0.0.1-security",
     "typescript": "^4.9.5",
-    "uuid": "^9.0.0",
+    "uuid": "^14.0.0",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
@@ -59,7 +59,7 @@
     "@types/jest": "^29.5.3",
     "@types/mocha": "^10.0.1",
     "@types/uuid": "^9.0.2",
-    "cypress": "^12.17.3",
+    "cypress": "^15.16.0",
     "gh-pages": "^6.0.0",
     "hygen": "^6.2.11",
     "jest": "^27.5.1"
